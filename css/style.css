@@ -141,6 +141,18 @@ body {
   transform: translateX(-50%) translateY(0);
 }
 
+/* Tooltip below the hotspot for top elements to prevent viewport clipping */
+.hotspot.tip-bottom .tip {
+  bottom: auto;
+  top: calc(100% + 8px);
+  transform: translateX(-50%) translateY(-6px);
+}
+.hotspot.tip-bottom:hover .tip,
+.hotspot.tip-bottom:focus .tip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
 .scroll-cue {
   position: absolute;
   bottom: 26px;

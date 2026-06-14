@@ -10,6 +10,9 @@
   DATA.forEach((s) => {
     const spot = document.createElement("button");
     spot.className = "hotspot";
+    if (s.hotspot.y < 35) {
+      spot.classList.add("tip-bottom");
+    }
     spot.style.left = s.hotspot.x + "%";
     spot.style.top = s.hotspot.y + "%";
     spot.setAttribute("aria-label", s.nameVi);
@@ -78,7 +81,6 @@
 
       <section class="story-section">
         <div class="container narrow">
-          <h2 class="block-head">Opening Scene</h2>
           <div class="prose">${p(s.opening)}</div>
         </div>
       </section>
@@ -120,7 +122,6 @@
 
       <section class="story-section">
         <div class="container narrow">
-          <h2 class="block-head">Story</h2>
           <div class="prose">${p(s.story)}</div>
         </div>
       </section>

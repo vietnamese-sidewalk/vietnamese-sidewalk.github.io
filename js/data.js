@@ -76,7 +76,7 @@ window.SIDEWALK_DATA = [
     nameVi: "Chợ cóc",
     nameEn: "The Pop-up Market",
     teaser: "A disappearing market where survival depends on finding a place to stand.",
-    hotspot: { x: 25, y: 62.5 },
+    hotspot: { x: 16.5, y: 60.5 },
     embedHtml: `<iframe width="90%" height="500px" allowFullScreen="true" allow="accelerometer; magnetometer; gyroscope; xr-spatial-tracking" style="display:block; margin:20px auto; border:0 none; max-width:880px;border-radius:8px; box-shadow: 0 1px 1px rgba(0,0,0,0.11),0 2px 2px rgba(0,0,0,0.11),0 4px 4px rgba(0,0,0,0.11),0 6px 8px rgba(0,0,0,0.11),0 8px 16px rgba(0,0,0,0.11);" src="https://panoraven.com/en/embed/wOPXhg1riJ"></iframe>`,
     video: "assets/video/cho_coc.mp4",
     title: "A Market Without a Place",
