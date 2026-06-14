@@ -77,8 +77,7 @@ window.SIDEWALK_DATA = [
     nameEn: "The Pop-up Market",
     teaser: "A disappearing market where survival depends on finding a place to stand.",
     hotspot: { x: 25, y: 62.5 },
-    // Temporary placeholder model until the chợ cóc scan is ready.
-    model: "assets/3d_model/ganh_banh_com.glb",
+    embedHtml: `<iframe width="90%" height="500px" allowFullScreen="true" allow="accelerometer; magnetometer; gyroscope; xr-spatial-tracking" style="display:block; margin:20px auto; border:0 none; max-width:880px;border-radius:8px; box-shadow: 0 1px 1px rgba(0,0,0,0.11),0 2px 2px rgba(0,0,0,0.11),0 4px 4px rgba(0,0,0,0.11),0 6px 8px rgba(0,0,0,0.11),0 8px 16px rgba(0,0,0,0.11);" src="https://panoraven.com/en/embed/wOPXhg1riJ"></iframe>`,
     video: "assets/video/cho_coc.mp4",
     title: "A Market Without a Place",
     sub: "The struggle of finding somewhere to belong",
@@ -87,7 +86,7 @@ window.SIDEWALK_DATA = [
       "A few baskets. A few sellers. A few customers.",
       "Then disappear."
     ],
-    space: "Explore the temporary market environment — the baskets, the goods, the arrangement of a small street market. A space that exists because people continue to create it.",
+    space: "Explore the temporary market environment in this 360° view — the baskets, the goods, the arrangement of a small street market. A space that exists because people continue to create it.",
     interviewIntro: "Hear the vendor explain why she chose this work, how the market supports her daily life, the uncertainty of finding a place to sell, and her hopes for the future.",
     story: [
       "For more than ten years, she sold vegetables in these small informal markets.",

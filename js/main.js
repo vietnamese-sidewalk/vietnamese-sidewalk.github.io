@@ -85,8 +85,9 @@
 
       <section class="story-section dark">
         <div class="container">
-          <h2 class="block-head">3D Space</h2>
+          <h2 class="block-head">${s.embedHtml ? "360° Space" : "3D Space"}</h2>
           <p class="block-intro">${s.space}</p>
+          ${s.embedHtml ? s.embedHtml : `
           <model-viewer
             class="model"
             src="${s.model}"
@@ -100,6 +101,7 @@
             loading="lazy">
             <div class="model-loading" slot="poster">Loading 3D model…</div>
           </model-viewer>
+          `}
         </div>
       </section>
 
