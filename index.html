@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lề Đường Lề Đời · Life Alongside the Sidewalk</title>
+  <meta name="description" content="A digital memory of Hanoi's disappearing sidewalk culture." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <!-- ===================== HOME VIEW ===================== -->
+  <main id="home" class="view">
+    <!-- HERO: full-screen interactive map -->
+    <section class="hero" id="hero">
+      <div class="map-wrap" id="mapWrap">
+        <img src="assets/static_map.png" alt="Map of Hanoi sidewalk memories" class="map-img" id="mapImg" />
+        <div class="map-overlay" id="mapOverlay"><!-- hotspots injected by JS --></div>
+      </div>
+      <div class="scroll-cue" id="scrollCue">
+        <span>Scroll to explore</span>
+        <div class="chevron"></div>
+      </div>
+    </section>
+
+    <!-- OPENING NARRATIVE -->
+    <section class="narrative">
+      <div class="container">
+        <p class="kicker">A digital memory of Hanoi's disappearing sidewalk culture</p>
+        <h1 class="title">Lề Đường Lề Đời</h1>
+        <p class="subtitle">Life Alongside the Sidewalk</p>
+
+        <div class="prose">
+          <p>Every city has places that seem ordinary — until they disappear.</p>
+          <p>In Hanoi, a small plastic stool, a glass of iced tea, a street cart, or a basket of vegetables were never just objects. They were spaces where people worked, met, rested, and built their lives.</p>
+          <p>For generations, sidewalks were not only paths for walking. They were places where everyday stories unfolded.</p>
+          <p>A worker stopping for a 5,000&nbsp;VND cup of tea before entering a hospital. A vendor waking up at 2&nbsp;a.m. to prepare cốm for the morning streets. A woman carrying vegetables through narrow alleys, searching for a place where she could earn enough for the day.</p>
+          <p>This project preserves four small corners of Hanoi — not because they are famous, but because they represent a way of life that may soon exist only in memory.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY CARDS -->
+    <section class="stories">
+      <div class="container">
+        <h2 class="section-head">Four Sidewalk Stories</h2>
+        <p class="section-sub">This is not a map of places. It is a map of memories.</p>
+        <div class="card-grid" id="cardGrid"><!-- cards injected by JS --></div>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+      <div class="container">
+        <h2 class="section-head">What Remains After the Sidewalk Disappears?</h2>
+        <div class="prose">
+          <p>Sidewalk culture is often described through objects: plastic chairs, street carts, small markets. But these objects were never the culture itself.</p>
+          <p>The culture lived inside the people. In their routines. Their relationships. Their memories.</p>
+          <p>This project does not attempt to freeze Hanoi in the past. Cities must change. But as Hanoi moves forward, the stories of those who built their lives on these sidewalks should continue to exist.</p>
+          <p>Through 3D digital preservation, video interviews, and visual documentation, these small corners of Hanoi remain accessible — not as lost places, but as memories of the people who made them meaningful.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>Lề Đường Lề Đời · Life Alongside the Sidewalk</p>
+        <p class="muted">"Walking through Hanoi, meeting people, and listening to the stories hidden inside ordinary streets."</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ===================== STORY VIEW ===================== -->
+  <main id="story" class="view hidden">
+    <button class="back-btn" id="backBtn" aria-label="Return to map">
+      <span class="arrow">&larr;</span> Return to map
+    </button>
+    <div id="storyContent"><!-- injected by JS --></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

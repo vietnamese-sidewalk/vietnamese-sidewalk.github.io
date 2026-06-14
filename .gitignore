@@ -1,0 +1,6 @@
+# OS files
+.DS_Store
+
+# Original (uncompressed) interview footage — far exceeds GitHub's 100MB
+# per-file limit. Only the web-optimized copies in assets/video/ are deployed.
+assets/interview/
